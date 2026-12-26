@@ -1,0 +1,26 @@
+[project]
+name = "generative-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mahesh Bokde", email = "bokdemahesh2005@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai[httpx]>=2.33.0",
+    "langchain>=1.4.10",
+    "langchain-google-genai>=4.4.4",
+    "langchain-huggingface>=1.2.3",
+    "langchain-mistralai>=1.1.6",
+    "langchain-openai>=1.7.4",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+generative-ai = "generative_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
